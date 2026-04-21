@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova's Unblocked Arcade</title>
+    <script>
+      // Diagnostic tool to help find why the page isn't loading
+      window.onerror = function(msg, url, lineNo, columnNo, error) {
+        var root = document.getElementById('root');
+        if (root) {
+          root.innerHTML = '<div style="padding: 40px; color: #ff3e81; font-family: sans-serif; background: #121214; min-height: 100vh;">' +
+            '<h1 style="font-size: 24px; margin-bottom: 16px;">Runtime Error</h1>' +
+            '<p style="opacity: 0.8; margin-bottom: 24px;">' + msg + '</p>' +
+            '<div style="font-size: 12px; opacity: 0.5;">' +
+            '<p>URL: ' + url + '</p>' +
+            '<p>Line: ' + lineNo + ' Column: ' + columnNo + '</p>' +
+            '</div>' +
+            '<div style="margin-top: 32px; font-size: 14px; color: white; background: rgba(255,255,255,0.05); padding: 20px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);">' +
+            '<p style="font-weight: bold; margin-bottom: 10px;">Deployment Instructions:</p>' +
+            '<p style="margin-bottom: 8px;">If you are seeing this on Netlify or Vercel, ensure your settings are:</p>' +
+            '<ul style="margin-left: 20px; opacity: 0.8;">' +
+            '<li><b>Build Command:</b> npm run build</li>' +
+            '<li><b>Publish Directory:</b> dist</li>' +
+            '</ul>' +
+            '</div>' +
+            '</div>';
+        }
+        return false;
+      };
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div style="display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100vh; background-color: #121214; color: white; font-family: sans-serif; text-align: center; padding: 20px;">
+        <h1 style="color: #ff3e81; margin-bottom: 20px;">Still Seeing Local Code?</h1>
+        <p style="max-width: 600px; line-height: 1.6; opacity: 0.8;">
+          If you are seeing this message, it means GitHub is still trying to run your <strong>raw source code</strong> instead of the <strong>built website</strong>.
+        </p>
+        <div style="background: rgba(255,255,255,0.05); padding: 20px; border-radius: 12px; margin-top: 20px; border: 1px solid rgba(255,255,255,0.1);">
+          <p style="font-weight: bold; margin-bottom: 10px;">To fix this instantly:</p>
+          <ol style="text-align: left; display: inline-block;">
+            <li>Go to your GitHub Repository <strong>Settings</strong>.</li>
+            <li>Click <strong>Pages</strong> on the left.</li>
+            <li>Change "Source" to <strong>GitHub Actions</strong>.</li>
+          </ol>
+        </div>
+        <p style="margin-top: 20px; font-size: 12px; opacity: 0.5;">Loading Nova's Arcade Assets...</p>
+      </div>
+    </div>
+    <script type="module" src="src/main.jsx" onerror="console.error('Failed to load src/main.jsx. Ensure you have run npm run build and are looking at the dist folder, or that the path is correct.')"></script>
+  </body>
+</html>
+
